@@ -175,7 +175,7 @@ package com.example
 
 import club.gepetto.GcLog
 
-fun initLogging() {
+fun setupLogging() {
     GcLog.plant(GcLog.DebugTree())
 }
 ```
@@ -188,7 +188,7 @@ import Shared   // The name of your KMP framework
 @main
 struct iOSApp: App {
     init() {
-        LoggingKt.initLogging()
+        LoggingKt.setupLogging()
     }
 
     var body: some Scene {
